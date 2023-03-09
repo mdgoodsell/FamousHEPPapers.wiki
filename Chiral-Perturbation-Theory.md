@@ -6,6 +6,6 @@ These papers demonstrate how to write down effective lagrangians as nonlinear re
 
 
 
-### Phenomenological Lagrangians by Steven Weinberg in 1979 [[Phenomenological Lagrangians by Weinberg, S in 1978.](https://inspirehep.net/literature/133288)](https://inspirehep.net/literature/133288)
+### Phenomenological Lagrangians by Steven Weinberg in 1979 [https://inspirehep.net/literature/133288](https://inspirehep.net/literature/133288)
 
 This paper is partly a review of the development of Chiral Perturbation Theory up to that point, but shows how it can be used to perform calculations -- including at one loop.  
