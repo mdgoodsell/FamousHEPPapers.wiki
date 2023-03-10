@@ -13,7 +13,7 @@ This paper is partly a review of the development of Chiral Perturbation Theory u
 
 This paper notably showed that chiral symmetry is spontaneously broken in QCD, and that the chiral condensate expectation value is negative, $\langle \overline{\psi} \psi \rangle < 0.$
 
-### Parity Conservation in Quantum Chromodynamics by Vafa and Witten [https://inspirehep.net/literature/201704](https://inspirehep.net/literature/201704)
+### Parity Conservation in Quantum Chromodynamics by Vafa and Witten, 1984 [https://inspirehep.net/literature/201704](https://inspirehep.net/literature/201704)
 
 Showed that in parity-conserving vectorlike theories such as QCD, parity conservation is not spontaneously broken. In particular, the expectation values of $\langle \overline{u} u \rangle$ and $\langle \overline{d} d \rangle$ are equal. 
 
